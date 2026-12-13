@@ -1,7 +1,9 @@
-/** Información real del cumpleaños de Luna. Actualizada el 12 de noviembre de 2026. */
+/** Información del cumpleaños de Luna. Misa y ubicación confirmadas en diciembre de 2026. */
 window.LUNA_CONFIG = {
   dateTime: "2026-12-20T15:00:00-06:00",
-  massTime: "1:00 p. m.",
+  massTime: "12:00 p. m.",
+  massVenueName: "Parroquia Jesús de Nazareno",
+  massMapsUrl: "https://maps.app.goo.gl/1sWFYSMerh9B1P6w5?g_st=iw",
   venueName: "Jardín “El Portal”",
   venueAddress: "Calle Ignacio Zaragoza 415, Bella Vista, 52172 San Salvador Tizatlalli, Méx.",
   mapsUrl: "https://maps.app.goo.gl/ds9by9r6tCwpDaALA?g_st=ic",

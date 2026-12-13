@@ -1208,3 +1208,16 @@ body, .page-shell { background-color: #fff4f1; }
   width:52%;
   height:5.5%;
 }
+
+/* V26 · Misa de las 12:00 en Parroquia Jesús de Nazareno.
+   Mismo botón floral de ubicación para cada sede; enlaces independientes. */
+.scene--details #mass-map.illustrated-button {
+  display:block;
+  width:min(100%,360px);
+  min-height:0;
+  margin:10px auto 7px !important;
+  padding:0;
+}
+.scene--details #mass-map.illustrated-button[hidden] {
+  display:none !important;
+}

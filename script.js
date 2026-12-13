@@ -24,7 +24,15 @@
     setText('event-address', config.venueAddress.trim());
   }
 
-  // La ubicación de la iglesia sigue pendiente; sólo enlazamos el lugar de recepción.
+  // Itinerario: ubicación confirmada para la ceremonia religiosa y el jardín.
+  const massVenueName = typeof config.massVenueName === 'string' ? config.massVenueName.trim() : '';
+  if (massVenueName) setText('mass-venue', massVenueName);
+  const massMapsUrl = validWebUrl(config.massMapsUrl || '');
+  const massMapLink = el('mass-map');
+  if (massMapLink && massMapsUrl) {
+    massMapLink.href = massMapsUrl;
+    massMapLink.hidden = false;
+  }
   const venueMapsUrl = validWebUrl(config.mapsUrl || '');
   const venueMapLink = el('venue-map');
   if (venueMapLink && venueMapsUrl) {
