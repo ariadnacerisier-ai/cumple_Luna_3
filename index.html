@@ -14,9 +14,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Allura&family=DM+Sans:wght@400;500;600&family=Forum&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=misa26">
+  <link rel="stylesheet" href="styles.css?v=20261220fix">
   <script src="config.js" defer></script>
-  <script src="script.js?v=misa26" defer></script>
+  <script src="script.js?v=20261220fix" defer></script>
+  <style>
+    .reveal--ready { opacity: 1 !important; transform: none !important; }
+    .cover-fallback { padding: 2rem; text-align: center; color: #714966; background: #fff9f5; }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#historia">Ir al contenido</a>
@@ -26,6 +30,10 @@
         <h1 class="sr-only" id="cover-heading">El jardín encantado de Luna · Mis 3 años</h1>
         <div class="cover-art cover-art--full-art">
           <img src="assets/portada-luna-definitiva-25.webp" width="864" height="1536" fetchpriority="high" decoding="async" alt="El jardín encantado de Luna. Mis 3 años. Retrato de Luna entre flores rosas, un hada y mariposas. Un único botón rosa dice Descubre la magia y debajo se lee Desliza para descubrir.">
+          <div class="cover-fallback" hidden><h2>El jardín encantado de Luna</h2><p>Mis 3 años</p><a href="#detalles">Ver detalles de la fiesta</a></div>
+          <script>
+            (function(){var img=document.querySelector('.cover-art img');var fallback=document.querySelector('.cover-fallback');function show(){img.style.display='none';fallback.hidden=false;}img.addEventListener('error',show);if(img.complete&&!img.naturalWidth)show();})();
+          </script>
           <div class="magic-dust" id="magic-dust" aria-hidden="true"></div>
           <a class="cover-enter cover-enter--hotspot" href="#historia" aria-label="Descubre la magia, abre la invitación"></a>
           <a class="cover-scroll cover-scroll--hotspot" href="#historia" aria-label="Desliza para descubrir la invitación"></a>
